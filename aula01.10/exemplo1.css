@@ -1,0 +1,44 @@
+html{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-image: url("https://t.ly/HpWy");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+h1{
+    color: #2e0d30;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    background-color: #ffffff;
+}
+p{
+    font-size: 30px;
+    line-height: 1.5;
+    padding: 20px;
+    width: 50%;
+    margin: 0 auto;
+    font-family: "fantasy", fantasy;
+    font-weight: 400;
+    text-transform: none;
+    text-decoration: none;
+    color: #ffffff;
+}
+.classe1{
+    text-align: center;
+    border-color: aqua red blue yellow;
+    border-style: dashed solid dotted double;
+    border-width: 6px 8px 10px 12px;
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    margin-top: 100px;
+    margin-right: 100px;
+    margin-bottom: 100px;
+    margin-left: 100px;
+    
+}
